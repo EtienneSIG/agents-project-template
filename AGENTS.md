@@ -4,6 +4,14 @@ This file lists reusable agents and their responsibilities.
 
 ## Core agents
 
+### project-initializer
+Goal: collect project context through an interview flow and produce adaptation inputs for all other agents.
+
+Outputs:
+- Project profile document
+- Prompt adaptation matrix
+- Initial execution plan
+
 ### security-review
 Goal: identify vulnerabilities, insecure defaults, data exposure risks, and remediation priorities.
 
@@ -61,9 +69,10 @@ Outputs:
 ## Usage recommendation
 
 Run in this order for most projects:
-1. speckit-orchestrator
-2. speckit-specify
-3. speckit-plan
-4. speckit-tasks
-5. security-review
-6. compliance-eu-na
+1. project-initializer
+2. speckit-orchestrator
+3. speckit-specify
+4. speckit-plan
+5. speckit-tasks
+6. security-review
+7. compliance-eu-na

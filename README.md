@@ -21,6 +21,9 @@ A reusable starter kit for project-level AI agents focused on:
 - Planner: builds architecture and implementation plan.
 - Tasker: produces execution-ready tasks and milestones.
 
+4. Project Initializer Agent
+- Runs a structured interview to tailor all agent inputs before execution.
+
 ## Folder structure
 
 - .github/prompts: reusable prompt files for each agent
@@ -33,6 +36,7 @@ A reusable starter kit for project-level AI agents focused on:
 1. Copy this repository as a base for a new project.
 2. Adapt agent prompt files under .github/prompts.
 3. Start work with:
+   - project-initializer prompt to collect project context and adaptation inputs
    - speckit-orchestrator prompt for discovery and planning
    - speckit-specify prompt for detailed requirements
    - speckit-plan prompt for architecture and delivery strategy
@@ -47,6 +51,11 @@ A reusable starter kit for project-level AI agents focused on:
 4. Delivery slicing: use speckit-tasks
 5. Risk gate: use security-review
 6. Regulatory gate: use compliance-eu-na
+
+Initialization-first workflow:
+1. Run project-initializer and complete questionnaire
+2. Save answers in docs/project-profile.md
+3. Apply suggested adaptation inputs to each agent run
 
 ## Notes
 

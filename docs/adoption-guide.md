@@ -11,12 +11,17 @@
 - Applicable regulations:
 
 ## 3) Run the workflow
-1. speckit-orchestrator
-2. speckit-specify
-3. speckit-plan
-4. speckit-tasks
-5. security-review
-6. compliance-eu-na
+1. project-initializer
+2. speckit-orchestrator
+3. speckit-specify
+4. speckit-plan
+5. speckit-tasks
+6. security-review
+7. compliance-eu-na
+
+During initialization:
+- Capture answers in docs/project-profile.md
+- Use the generated adaptation matrix to parameterize all subsequent prompts
 
 ## 4) Add organization controls
 - Add policy references
